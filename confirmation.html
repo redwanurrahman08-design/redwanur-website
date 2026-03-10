@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Order Confirmation — REDWANUR</title>
+  <meta name="description" content="Order confirmation." />
+  <link rel="icon" type="image/jpeg" href="assets/profile-white.jpeg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="REDWANUR Home">
+        <div class="brand-mark">
+          <img src="assets/profile-white.jpeg" alt="REDWANUR logo">
+        </div>
+        <div class="brand-name">REDWANUR</div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="right">
+        <a class="btn btn-light" href="shop.html">Shop</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow reveal">CONFIRMATION</div>
+        <h1 class="h2 reveal">Order received</h1>
+
+        <div class="grid grid-2" style="margin-top:18px;">
+          <div class="card card-luxe reveal">
+            <div class="card-title">Order ID</div>
+            <div class="card-text" style="margin-top:10px;">
+              <strong data-order-id>—</strong>
+            </div>
+
+            <div class="hr"></div>
+
+            <div class="card-text">
+              bKash: <strong>01814112128</strong><br>
+              WhatsApp: <strong>01618899555</strong>
+            </div>
+
+            <div class="hero-actions" style="margin-top:14px;">
+              <a class="btn btn-dark" data-wa-btn href="#" target="_blank" rel="noopener">Send WhatsApp Confirmation</a>
+              <a class="btn btn-light" href="shop.html">Back to Shop</a>
+            </div>
+
+            <div class="small">Optional: send payment screenshot on WhatsApp for faster confirmation.</div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-title">What happens now?</div>
+            <div class="card-text" style="margin-top:10px;">
+              We verify sender bKash number + TrxID + amount, then confirm and ship.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <div class="footer-brand">REDWANUR</div>
+        <div class="small">DESIGNED IN BANGLADESH • WORLDWIDE SOON</div>
+      </div>
+      <div style="color:rgba(0,0,0,.60); font-size:12px;">
+        © <span id="year"></span> REDWANUR.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

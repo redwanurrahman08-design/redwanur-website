@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Checkout — REDWANUR</title>
+  <meta name="description" content="Checkout + bKash payment." />
+  <link rel="icon" type="image/jpeg" href="assets/profile-white.jpeg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="REDWANUR Home">
+        <div class="brand-mark">
+          <img src="assets/profile-white.jpeg" alt="REDWANUR logo">
+        </div>
+        <div class="brand-name">REDWANUR</div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="collections.html">Collections</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="right">
+        <a class="btn btn-light" href="cart.html" id="cartLink">Cart</a>
+        <a class="btn btn-dark" href="contact.html#vip">Join VIP</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="shipping.html">Shipping</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html#vip">Join VIP</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow reveal">CHECKOUT</div>
+        <h1 class="h2 reveal">Checkout</h1>
+
+        <p class="p reveal">
+          bKash receive: <strong class="plain-number">01814112128</strong> • WhatsApp: <strong class="plain-number">01618899555</strong><br>
+          Advance + COD means: <strong>40% product + full delivery charge paid now</strong>.
+        </p>
+
+        <!-- ✅ Clean premium instruction (added) -->
+        <div class="card reveal" style="margin-top:18px;">
+          <div class="badge">HOW TO ORDER</div>
+          <div class="card-text" style="margin-top:10px; line-height:2;">
+            1) Fill your details and choose Shipping + Payment type.<br>
+            2) Scroll down, pay the <strong>Pay Now</strong> amount to bKash, enter <strong>Sender Number + TrxID</strong>, then tap <strong>Place Order</strong>.
+          </div>
+        </div>
+
+        <div class="grid grid-2" style="margin-top:18px;">
+          <div class="card card-luxe reveal">
+
+            <div class="badge">ORDER ID</div>
+            <div class="card-text" style="margin-top:10px;">
+              Order ID: <strong data-checkout-orderid class="plain-number">—</strong>
+            </div>
+
+            <div class="hr"></div>
+
+            <form data-order-form>
+              <div class="form-row">
+                <input class="input" name="fullName" placeholder="Full name" required>
+                <input class="input" name="phone" placeholder="Phone number" required>
+                <input class="input" name="city" placeholder="City" required>
+                <input class="input" name="address" placeholder="Full address" required>
+              </div>
+
+              <div class="hr"></div>
+
+              <div class="eyebrow">SHIPPING</div>
+              <div class="choice-grid cols-2" style="margin-top:10px;">
+                <label class="choice">
+                  <input type="radio" name="shipping" value="Chattogram" checked>
+                  <div>
+                    <div class="card-title" style="font-size:16px;">Chattogram</div>
+                    <div class="card-text">Delivery charge applies</div>
+                  </div>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="shipping" value="Outside Chattogram">
+                  <div>
+                    <div class="card-title" style="font-size:16px;">Outside Chattogram</div>
+                    <div class="card-text">Delivery charge applies</div>
+                  </div>
+                </label>
+              </div>
+
+              <div class="hr"></div>
+
+              <div class="eyebrow">PAYMENT TYPE</div>
+              <div class="choice-grid cols-2" style="margin-top:10px;">
+                <label class="choice">
+                  <input type="radio" name="paymentType" value="Advance + COD" checked>
+                  <div>
+                    <div class="card-title" style="font-size:16px;">Advance + COD</div>
+                    <div class="card-text">40% product + full delivery paid now</div>
+                  </div>
+                </label>
+
+                <label class="choice">
+                  <input type="radio" name="paymentType" value="Full Payment">
+                  <div>
+                    <div class="card-title" style="font-size:16px;">Full Payment</div>
+                    <div class="card-text">Pay 100% now</div>
+                  </div>
+                </label>
+              </div>
+
+              <div class="hr"></div>
+
+              <div class="eyebrow">PAYMENT (2 STEPS)</div>
+              <p class="card-text" style="margin-top:10px; line-height:2;">
+                1) Send the <strong>Pay Now</strong> amount to bKash <strong class="plain-number">01814112128</strong>.<br>
+                2) Enter your <strong>Sender bKash number</strong> + <strong>TrxID</strong> below (screenshot optional).
+              </p>
+
+              <div class="hr"></div>
+
+              <div class="card-text" style="margin-top:10px;">
+                <strong>Sender bKash number (Required)</strong>
+              </div>
+              <input class="input" name="senderBkashNumber" placeholder="Sender bKash number (01XXXXXXXXX)" required style="margin-top:10px;">
+
+              <div class="card-text" style="margin-top:12px;">
+                <strong>Transaction ID (TrxID) (Required)</strong>
+              </div>
+              <div class="card-text" data-trx-help style="margin-top:6px;"></div>
+              <input class="input" name="bkashTrxId" placeholder="TrxID" required style="margin-top:10px;">
+
+              <div class="card-text" style="margin-top:12px;">
+                <strong>Payment screenshot link (Optional)</strong>
+              </div>
+              <input class="input" name="paymentProofLink" placeholder="Link (optional)" style="margin-top:10px;">
+
+              <div class="card-text" style="margin-top:12px;">
+                Prefer WhatsApp? Send your screenshot here (optional):
+              </div>
+              <div class="hero-actions" style="margin-top:10px;">
+                <a class="btn btn-wa" href="https://wa.me/8801618899555" target="_blank" rel="noopener">
+                  Send Screenshot on WhatsApp
+                </a>
+              </div>
+              <div style="margin-top:10px; font-size:12px; color:rgba(0,0,0,.60);">
+                WhatsApp link: <span class="plain-number">https://wa.me/8801618899555</span>
+              </div>
+
+              <div class="form-actions" style="margin-top:14px;">
+                <button class="btn btn-dark" type="submit">Place Order</button>
+                <span style="font-size:12px; color:rgba(0,0,0,.60);" data-status></span>
+              </div>
+
+              <div class="small">
+                Shipping details: <a href="shipping.html" style="text-decoration:underline;">Read Shipping Info</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-title">Order Summary</div>
+
+            <div class="cart-summary" style="margin-top:12px;">
+              <div class="row"><span>Items</span><strong data-checkout-items>0</strong></div>
+              <div class="row"><span>Subtotal</span><strong data-checkout-subtotal>৳0</strong></div>
+              <div class="row"><span>Shipping</span><strong data-checkout-shipping>৳0</strong></div>
+              <div class="hr"></div>
+              <div class="row"><span>Total</span><strong data-checkout-total>৳0</strong></div>
+              <div class="hr"></div>
+              <div class="row"><span>Pay Now (includes delivery)</span><strong data-checkout-paynow>৳0</strong></div>
+              <div class="row"><span>COD Due (product only)</span><strong data-checkout-cod>৳0</strong></div>
+            </div>
+
+            <div class="hr"></div>
+            <div class="card-text">
+              After placing order, you can also confirm via WhatsApp from the confirmation page (optional) to speed up verification.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <div class="footer-brand">REDWANUR</div>
+        <div class="small">DESIGNED IN BANGLADESH • WORLDWIDE SOON</div>
+      </div>
+      <div style="color:rgba(0,0,0,.60); font-size:12px;">
+        © <span id="year"></span> REDWANUR.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
